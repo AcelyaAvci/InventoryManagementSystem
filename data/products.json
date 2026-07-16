@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "name": "mouse",
+        "category": "elektronik",
+        "stock": 15,
+        "buy_price": 600.0,
+        "sell_price": 1300.0
+    },
+    {
+        "id": 2,
+        "name": "klavye",
+        "category": "elektronik",
+        "stock": 20,
+        "buy_price": 300.0,
+        "sell_price": 1200.0
+    }
+]
